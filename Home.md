@@ -1,4 +1,5 @@
-Welcome to the cmput404-project wiki!
+### Welcome to the [project name] wiki!
+
 [Figma](/)
 
 [All User Stories]()
