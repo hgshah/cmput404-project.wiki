@@ -4,12 +4,11 @@ source venv/bin/activate
 
 pip install -r requirements.txt
 ```
+Windows: ```venv\Scripts\activate```
+
 <hr>
 
-Switching to PostgresDB (MACOS)
-https://daily-dev-tips.com/posts/installing-postgresql-on-a-mac-with-homebrew/
-
-Installing postgres:
+Installing postgres (MAC/Linux):
 
 ```
 brew update
@@ -66,3 +65,11 @@ Exit out of psql:  <kbd>Cmd</kbd> + <kbd>C</kbd>
 <hr>
 
 You must run the postgres database as you're running the server!
+
+References:
+
+<cite>
+https://daily-dev-tips.com/posts/installing-postgresql-on-a-mac-with-homebrew/
+
+https://tableplus.com/blog/2018/10/how-to-start-stop-restart-postgresql-server.html
+</cite>
