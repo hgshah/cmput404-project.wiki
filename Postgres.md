@@ -30,7 +30,7 @@ CREATE ROLE mysocialuser WITH LOGIN PASSWORD 'password';
 ALTER ROLE mysocialuser CREATEDB;
 ```
 
-Exit out of psql:  <kbd>Cmd</kbd> + <kbd>z</kbd>
+Exit out of psql:  <kbd>Cmd</kbd> + <kbd>C</kbd>
 ```
 python manage.py makemigrations
 
