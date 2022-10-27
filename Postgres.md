@@ -40,9 +40,9 @@ python manage.py createsuperuser
 ```
 
 To start the database:
-```brew services start postgresql```
+```brew services start postgresql``` or ```pg_ctl -D /usr/local/var/postgres start```
 
 To stop the database:
-```brew services stop postgresql```
+```brew services stop postgresql``` or ```pg_ctl -D /usr/local/var/postgres stop```
 
 You must run the postgres database as you're running the server!
