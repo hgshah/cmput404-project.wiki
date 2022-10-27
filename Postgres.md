@@ -30,7 +30,7 @@ CREATE ROLE mysocialuser WITH LOGIN PASSWORD 'password';
 ALTER ROLE mysocialuser CREATEDB;
 ```
 
-Exit out of psql:  <kbd>Cmd</kbd> + <kbd>C</kbd>
+Migrate data Django:
 ```
 python manage.py makemigrations
 
@@ -44,5 +44,25 @@ To start the database:
 
 To stop the database:
 ```brew services stop postgresql``` or ```pg_ctl -D /usr/local/var/postgres stop```
+
+<hr>
+
+### On Windows:
+
+First, you need to find the PostgreSQL database directory, it can be something like C:\Program Files\PostgreSQL\10.4\data. Then open Command Prompt and execute this command:
+
+```pg_ctl -D "C:\Program Files\PostgreSQL\9.6\data" start```
+
+To stop the server
+
+```pg_ctl -D "C:\Program Files\PostgreSQL\9.6\data" stop```
+
+To restart the server:
+
+```pg_ctl -D "C:\Program Files\PostgreSQL\9.6\data" restart```
+
+<hr>
+Exit out of psql:  <kbd>Cmd</kbd> + <kbd>C</kbd>
+<hr>
 
 You must run the postgres database as you're running the server!
