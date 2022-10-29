@@ -18,3 +18,5 @@ pip install -r requirements.txt
 [In progress user stories]()
 
 [Video Demo]()
+
+[References](https://github.com/hgshah/cmput404-project/wiki/References)
