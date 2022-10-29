@@ -15,7 +15,14 @@ brew update
 
 brew install postgresql
 ```
+### On Ubuntu:
+```
+sudo apt update
 
+sudo apt install postgresql postgresql-contrib
+
+sudo systemctl start postgresql.service
+```
 To start the database:
 ```
 brew services start postgresql
@@ -72,4 +79,6 @@ References:
 https://daily-dev-tips.com/posts/installing-postgresql-on-a-mac-with-homebrew/
 
 https://tableplus.com/blog/2018/10/how-to-start-stop-restart-postgresql-server.html
+
+https://www.digitalocean.com/community/tutorials/how-to-install-postgresql-on-ubuntu-20-04-quickstart
 </cite>
